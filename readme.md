@@ -1,0 +1,1 @@
+the is a learning project to learn fastapi framework
