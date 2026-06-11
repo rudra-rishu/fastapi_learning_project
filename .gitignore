@@ -2,3 +2,4 @@ venv/
 *.json
 *.db
 __pycache__/
+.env
