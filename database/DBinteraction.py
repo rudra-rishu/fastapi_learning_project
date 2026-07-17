@@ -34,9 +34,3 @@ async_session=sessionmaker(
         expire_on_commit=False
 )
 
-async def create_table():
-    async with engine.begin() as conn: 
-        await conn.run_sync(SQLModel.metadata.create_all) # run_sync is used because : create_all is a synchronous/blocking function — it doesn't know about async/await. If you call it directly in an async context, it blocks the event loop — no other coroutines can run while it's executing.
-    
-
-
