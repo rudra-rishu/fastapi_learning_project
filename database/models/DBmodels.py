@@ -50,7 +50,7 @@ class route(SQLModel,table=True):
     id:Optional[uuid.UUID]=Field(default_factory=uuid.uuid4,primary_key=True)
     route_name:str
     start_time:time=Field(sa_type=Time)
-    stops:List[str]=Field(defaul_factory=List, sa_column=Column(JSON))
+    stops:List[str]=Field(default_factory=List, sa_column=Column(JSON))
     is_active: bool = Field(default=True)
     created_at: datetime | None = Field(
         default=None,
